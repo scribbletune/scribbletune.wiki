@@ -19,7 +19,7 @@ Scribbletune combines it's own pattern language, Tone's [player](https://tonejs.
 scribble.clip({
 	sample: '/path/to/soundfile.wav',
 	pattern: 'x'
-});
+}).start();
 ```
 
 or if this was a synth, then
@@ -28,22 +28,58 @@ or if this was a synth, then
 scribble.clip({
 	synth: 'FMSynth',
 	pattern: 'x--x'
-});
+}).start();
 ```
 
-#### Available Synths
+If you'd like to add use a preset for the synth, you can simply provide it in the format `EffectName:Preset`
+
+```javascript
+scribble.clip({
+	synth: 'FMSynth:ThinSaws',
+	pattern: 'x--x'
+}).start();
+```
+
+Finally, you can add effects to your clip (in the same format `EffectName:Preset` or just `EffectName`) in an array:
+
+```javascript
+scribble.clip({
+	synth: 'FMSynth:ThinSaws',
+	pattern: 'x--x',
+	effects: ['Chorus', 'JCReverb:BounceHall']
+}).start();
+```
+
+#### Available Synths & Effects (from Tone.js)
+
+###### Synths
 * AMSynth
 * DuoSynth
 * FMSynth
-* Instrument
 * MembraneSynth
 * MetalSynth
 * MonoSynth
 * NoiseSynth
 * PluckSynth
 * PolySynth
-* Sampler
 * Synth
+
+###### Effects
+* AutoFilter
+* AutoPanner
+* AutoWah
+* BitCrusher
+* Chebyshev
+* Chorus
+* Distortion
+* FeedbackDelay
+* Freeverb
+* JCReverb
+* Phaser
+* PingPongDelay
+* PitchShift
+* Tremolo
+* Vibrato
 
 ### Session
 
