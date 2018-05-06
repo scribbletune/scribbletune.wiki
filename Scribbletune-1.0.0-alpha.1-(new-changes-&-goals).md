@@ -86,7 +86,7 @@ scribble.clip({
 Scribbletune takes inspiration from [Ableton Live's session](https://www.ableton.com/en/manual/session-view/) view which lets you work with multiple channels of sound sources or instruments. It lets you play clips or sequences along a channel or multiple channels across a particular row. You can define a session with all the material you need upfront, like this:
 
 ```javascript
-var channel1 = session.createSession([
+var channel1 = scribble.createSession([
 	{
 		sample: '/sounds/kick.wav',
 		clips: [
