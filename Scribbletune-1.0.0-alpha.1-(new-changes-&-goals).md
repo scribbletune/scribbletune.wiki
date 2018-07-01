@@ -9,14 +9,14 @@
 
 While the documentation gets updated with the newer changes, here is a quick reference for some of the new functionality available:
 
-### clip
+### loop
 
 Scribbletune combines it's own pattern language, Tone's [player](https://tonejs.github.io/docs/r12/Player) & [instruments](https://tonejs.github.io/docs/r12/Instrument) and [sequence method](https://tonejs.github.io/docs/r12/Sequence) to create clips. This clip, at the very least, requires a audio sample OR a synth along with a pattern.
 
 **Examples:**
 
 ```javascript
-scribble.clip({
+scribble.loop({
 	sample: '/path/to/soundfile.wav',
 	pattern: 'x'
 }).start();
@@ -25,7 +25,7 @@ scribble.clip({
 or if this was a synth, then
 
 ```javascript
-scribble.clip({
+scribble.loop({
 	synth: 'FMSynth',
 	pattern: 'x--x'
 }).start();
@@ -34,7 +34,7 @@ scribble.clip({
 If you'd like to add use a preset for the synth, you can simply provide it in the format `EffectName:Preset`
 
 ```javascript
-scribble.clip({
+scribble.loop({
 	synth: 'FMSynth:ThinSaws',
 	pattern: 'x--x'
 }).start();
@@ -43,7 +43,7 @@ scribble.clip({
 Finally, you can add effects to your clip (in the same format `EffectName:Preset` or just `EffectName`) in an array:
 
 ```javascript
-scribble.clip({
+scribble.loop({
 	synth: 'FMSynth:ThinSaws',
 	pattern: 'x--x',
 	effects: ['Chorus', 'JCReverb:BounceHall']
