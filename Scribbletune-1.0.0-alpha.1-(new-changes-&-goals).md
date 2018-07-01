@@ -11,7 +11,7 @@ While the documentation gets updated with the newer changes, here is a quick ref
 
 ### loop
 
-Scribbletune combines it's own pattern language, Tone's [player](https://tonejs.github.io/docs/r12/Player) & [instruments](https://tonejs.github.io/docs/r12/Instrument) and [sequence method](https://tonejs.github.io/docs/r12/Sequence) to create clips. This clip, at the very least, requires a audio sample OR a synth along with a pattern.
+Scribbletune combines it's own pattern language, Tone's [player](https://tonejs.github.io/docs/r12/Player) & [instruments](https://tonejs.github.io/docs/r12/Instrument) and [sequence method](https://tonejs.github.io/docs/r12/Sequence) to create loops. This loop, at the very least, requires a audio sample OR a synth along with a pattern.
 
 **Examples:**
 
